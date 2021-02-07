@@ -5,3 +5,8 @@ EnhancedRibbon继承了原生的Netflix Ribbon实现本地负载均衡，同时�
 
 ## 2. 如何使用
 ### 2.1引入依赖
+`<dependency>
+    <groupId>com.github.berbatov001</groupId>
+    <artifactId>enhanced-ribbon</artifactId>
+    <version>1.0-SNAPSHOT</version>
+</dependency>`
