@@ -17,6 +17,6 @@ EnhancedRibbon继承了原生的Netflix Ribbon实现本地负载均衡，同时�
 
 ### 2.3使用RemoteClient完成服务之间的调用
 `
-@Autowired  
+@Autowired ****
 private RemoteClient remoteClient;
 `
