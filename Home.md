@@ -1,7 +1,7 @@
 # EnhancedRibbon简介
 
 ## 1. 整体介绍
-EnhancedRibbon继承了原生的Netflix Ribbon实现本地负载均衡，同时使用Nacos-Client想Nacos注册中心注册、发送心跳，拉去服务列表。最后通过RestTemlate向远端的实例发送Http请求。如下图：
+EnhancedRibbon集成了原生的Netflix Ribbon实现本地负载均衡，同时使用Nacos-Client想Nacos注册中心注册、发送心跳，拉取服务列表。最后通过RestTemplate向远端的实例发送Http请求。如下图：
 <img src="img/frame.png" width = "800"  alt="EnhanceRibbon架构图" align=center/>
 
 ## 2. 如何使用
